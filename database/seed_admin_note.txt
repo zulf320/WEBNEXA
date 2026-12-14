@@ -1,0 +1,1 @@
+Akun admin starter: admin@webnexa.local / Admin123! Ganti password awal sebelum aplikasi dipasang pada server publik.
